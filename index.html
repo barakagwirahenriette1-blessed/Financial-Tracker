@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker - Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MAIN SECTION -->
+    <div class="container">
+
+        <!-- LEFT SIDE -->
+        <div class="left-box">
+            <div class="icon-box">
+                📈
+            </div>
+            <h2>Manage Your Money</h2>
+            <p>
+                Track expenses, visualize spending patterns, and
+                take control of your finances with our intuitive
+                personal finance tracker.
+            </p>
+
+            <ul>
+                <li>Real-time expense tracking</li>
+                <li>Smart analytics & insights</li>
+                <li>Export & backup your data</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="form-card">
+            <div class="tabs">
+                <button class="inactive">Sign In</button>
+                <button class="active">Create Account</button>
+            </div>
+
+            <div class="fields">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" id="fullname">
+
+                <label>Email</label>
+                <input type="email" placeholder="you@example.com" id="email">
+
+                <label>Password</label>
+                <input type="password" placeholder="********" id="password">
+            </div>
+
+           <button class="signin-btn" style="margin-top:10px;">Sign In</button>
+
+
+            <p class="legal">
+                By signing up, you agree to our Terms of Service and Privacy Policy.
+            </p>
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px;
+}
+
+.left-box {
+    width: 40%;
+}
+
+.icon-box {
+    background: #e0f6e8;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.left-box h2 {
+    margin-top: 20px;
+    font-size: 28px;
+    color: #0b3d25;
+}
+
+.left-box p {
+    width: 80%;
+    margin: 10px 0 20px;
+    color: #333;
+}
+
+.left-box ul li {
+    margin: 8px 0;
+}
+
+.form-card {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tabs button {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tabs .active {
+    border-bottom: 3px solid black;
+}
+
+.tabs .inactive {
+    color: #999;
+}
+
+.fields {
+    margin-top: 20px;
+}
+
+.fields label {
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.fields input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.create-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #0b8f49;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.legal {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+
+    </style>
+    
+</body>
+</html>
